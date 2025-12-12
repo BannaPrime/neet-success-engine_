@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEET Elite Success Engine - Your Complete 70-Day NEET Success System | Early Warrior Pre-Registration</title>
+    <meta name="description" content="Join 2,000+ NEET Warriors. Complete 70-Day structured system with daily tasks, revision plans, tests & mentorship. Lock your 7-10% launch discount. Make your parents proud.">
+    <meta name="keywords" content="NEET preparation, NEET study plan, NEET success system, NEET 70 day plan, NEET revision strategy, NEET daily tasks, NEET backlog clearing">
+    <meta property="og:title" content="NEET Elite Success Engine - Transform Your NEET Journey">
+    <meta property="og:description" content="Structured 70-Day NEET Success System. Daily guidance, revision, tests & motivation. Pre-register now for exclusive Early Warrior discount.">
+    <meta property="og:type" content="website">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #FFFFFF;
+            color: #0B2545;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #0B2545 0%, #134574 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(244,180,0,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            top: -200px;
+            right: -200px;
+            animation: pulse 4s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            color: white;
+            padding: 60px 0;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(244,180,0,0.2);
+            color: #F4B400;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            border: 1px solid #F4B400;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 24px;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+
+        .highlight {
+            color: #F4B400;
+            position: relative;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-bottom: 40px;
+            opacity: 0.95;
+            line-height: 1.6;
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+
+        .cta-group {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+            animation: fadeInUp 1s ease-out 0.8s both;
+        }
+
+        .btn {
+            padding: 18px 40px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            border: none;
+        }
+
+        .btn-primary {
+            background: #F4B400;
+            color: #0B2545;
+            box-shadow: 0 10px 30px rgba(244,180,0,0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(244,180,0,0.5);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: #0B2545;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+            animation: fadeInUp 1s ease-out 1s both;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #F4B400;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 100px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 60px;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: #0B2545;
+            margin-bottom: 20px;
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: #666;
+        }
+
+        /* Benefits Section */
+        .benefits {
+            background: #f8f9fa;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .benefit-card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .benefit-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #0B2545;
+        }
+
+        .benefit-text {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        /* How It Works */
+        .steps {
+            background: white;
+        }
+
+        .steps-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .step {
+            text-align: center;
+            position: relative;
+        }
+
+        .step-number {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #0B2545, #134574);
+            color: #F4B400;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: 800;
+            margin: 0 auto 25px;
+            box-shadow: 0 8px 20px rgba(11,37,69,0.3);
+        }
+
+        .step-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #0B2545;
+        }
+
+        .step-text {
+            color: #666;
+        }
+
+        /* Features */
+        .features {
+            background: #0B2545;
+            color: white;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .feature {
+            padding: 30px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 15px;
+            border: 1px solid rgba(244,180,0,0.2);
+            transition: all 0.3s ease;
+        }
+
+        .feature:hover {
+            background: rgba(244,180,0,0.1);
+            border-color: #F4B400;
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .feature-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #F4B400;
+        }
+
+        /* Pricing */
+        .pricing {
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+        }
+
+        .pricing-card {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            border-radius: 25px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+            text-align: center;
+            border: 3px solid #F4B400;
+        }
+
+        .price-tag {
+            font-size: 4rem;
+            font-weight: 800;
+            color: #0B2545;
+            margin: 20px 0;
+        }
+
+        .price-tag span {
+            font-size: 2rem;
+            color: #666;
+        }
+
+        .original-price {
+            text-decoration: line-through;
+            color: #999;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .price-features {
+            text-align: left;
+            margin: 30px 0;
+        }
+
+        .price-feature {
+            padding: 12px 0;
+            border-bottom: 1px solid #f0f0f0;
+            font-size: 1.1rem;
+        }
+
+        .price-feature::before {
+            content: "✓";
+            color: #F4B400;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* Urgency Section */
+        .urgency {
+            background: linear-gradient(135deg, #0B2545 0%, #134574 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+
+        .countdown-item {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 15px;
+            min-width: 120px;
+        }
+
+        .countdown-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #F4B400;
+            display: block;
+        }
+
+        .countdown-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            text-transform: uppercase;
+        }
+
+        /* Form Section */
+        .form-section {
+            background: #f8f9fa;
+        }
+
+        .form-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            border-radius: 25px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .form-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .form-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #0B2545;
+            margin-bottom: 15px;
+        }
+
+        .form-subtitle {
+            font-size: 1.2rem;
+            color: #666;
+        }
+
+        .security-note {
+            text-align: center;
+            margin-top: 20px;
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* About Section */
+        .about {
+            background: white;
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .trust-line {
+            font-size: 1.4rem;
+            line-height: 1.8;
+            color: #0B2545;
+            font-weight: 600;
+            margin: 30px 0;
+            padding: 40px;
+            background: #f8f9fa;
+            border-radius: 20px;
+            border-left: 5px solid #F4B400;
+        }
+
+        /* FAQ */
+        .faq {
+            background: #f8f9fa;
+        }
+
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: white;
+            margin-bottom: 20px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+
+        .faq-question {
+            padding: 25px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #0B2545;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-question:hover {
+            background: #f8f9fa;
+        }
+
+        .faq-answer {
+            padding: 0 25px 25px;
+            color: #666;
+            line-height: 1.8;
+            display: none;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        /* Footer */
+        footer {
+            background: #0B2545;
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h3 {
+            color: #F4B400;
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+        }
+
+        .footer-link {
+            display: block;
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            margin-bottom: 12px;
+            transition: color 0.3s ease;
+        }
+
+        .footer-link:hover {
+            color: #F4B400;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            opacity: 0.8;
+        }
+
+        /* Sticky CTA */
+        .sticky-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: #0B2545;
+            padding: 15px;
+            box-shadow: 0 -5px 20px rgba(0,0,0,0.2);
+            z-index: 1000;
+            display: none;
+        }
+
+        .sticky-cta.visible {
+            display: block;
+        }
+
+        .sticky-cta .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .sticky-cta-text {
+            color: white;
+            font-weight: 600;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            h2 {
+                font-size: 1.2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .cta-group {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+
+            .hero-stats {
+                justify-content: center;
+            }
+
+            .form-container {
+                padding: 30px 20px;
+            }
+
+            .pricing-card {
+                padding: 40px 20px;
+            }
+
+            .sticky-cta .container {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge">🏆 NEET Elite Success Engine - The Smart Choice</div>
+                <h1>Your Complete 70-Day System to <span class="highlight">Fulfil Your Dream</span> — and Your <span class="highlight">Parents' Pride</span></h1>
+                <h2>Daily tasks • Smart revision system • Tests • Motivation • Dedicated success team guiding you every step</h2>
+                
+                <div class="cta-group">
+                    <a href="#register" class="btn btn-primary">Pre-Register & Lock 7-10% Launch Discount</a>
+                    <a href="#how-it-works" class="btn btn-secondary">See How It Works</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">2,000</span>
+                        <span class="stat-label">Early Warrior Spots Only</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">70</span>
+                        <span class="stat-label">Days to Complete Success</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100+</span>
+                        <span class="stat-label">Already Registered</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why NEET Warriors Choose Us</h2>
+                <p class="section-subtitle">The complete system that removes confusion, clears backlogs, and builds daily consistency</p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">📚</div>
+                    <h3 class="benefit-title">Smart Study Engine</h3>
+                    <p class="benefit-text">Daily plans automatically prepared for you. No more waking up confused about what to study today.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h3 class="benefit-title">Systematic Study Model</h3>
+                    <p class="benefit-text">No confusion—just follow the plan. Clear your entire backlog in 70 structured days.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3 class="benefit-title">Toppers' Workflow Technology</h3>
+                    <p class="benefit-text">Built on proven routines of top performers. You get their exact systematic approach.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">💪</div>
+                    <h3 class="benefit-title">Mindset & Motivation</h3>
+                    <p class="benefit-text">Daily coaching messages to keep you strong, focused, and emotionally supported throughout your journey.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔄</div>
+                    <h3 class="benefit-title">Smart Revision System</h3>
+                    <p class="benefit-text">Never forget what you studied. Our systematic revision cycles ensure permanent retention.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">👥</div>
+                    <h3 class="benefit-title">Dedicated Success Team</h3>
+                    <p class="benefit-text">You're not alone. Our team works daily to guide, support, and ensure your success.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="steps" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-subtitle">Three simple steps to start your structured NEET success journey</p>
+            </div>
+
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Pre-Register Now</h3>
+                    <p class="step-text">Takes just 10 seconds. Lock your Early Warrior discount and priority access.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">Get Your Badge</h3>
+                    <p class="step-text">Receive Early Warrior badge + join exclusive Telegram prelaunch community.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Start Day-1 Instantly</h3>
+                    <p class="step-text">Access opens on launch day. Begin your systematic 70-day success journey immediately.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" style="color: white;">Everything You Need, All in One Place</h2>
+                <p class="section-subtitle" style="color: rgba(255,255,255,0.8);">Complete toolkit for NEET success</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">📅</div>
+                    <h4 class="feature-title">70-Day Master Plan</h4>
+                    <p>Complete syllabus coverage with daily breakdown</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">✅</div>
+                    <h4 class="feature-title">Daily Task Lists</h4>
+                    <p>Wake up and know exactly what to do today</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">🔄</div>
+                    <h4 class="feature-title">Revision Cycles</h4>
+                    <p>Systematic spaced repetition for permanent memory</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">📝</div>
+                    <h4 class="feature-title">Practice Tests & MCQs</h4>
+                    <p>Regular testing to track progress and improve</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">🎵</div>
+                    <h4 class="feature-title">Focus Music</h4>
+                    <p>Curated soundtracks for deep concentration</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">📄</div>
+                    <h4 class="feature-title">PYQs & Formula Sheets</h4>
+                    <p>Previous year questions and quick reference materials</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">💬</div>
+                    <h4 class="feature-title">Telegram Community</h4>
+                    <p>Join serious warriors on the same journey</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">🎓</div>
+                    <h4 class="feature-title">Success Coaching</h4>
+                    <p>Daily motivation and mindset guidance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Invest in Your Dream — One-Time Lifetime Access</h2>
+                <p class="section-subtitle">Every day you delay is wasted time. This small investment ensures your complete success.</p>
+            </div>
+
+            <div class="pricing-card">
+                <div class="original-price">Original Value: ₹5,000+</div>
+                <div class="price-tag">₹19 - ₹249<span>/lifetime</span></div>
+                <p style="color: #F4B400; font-size: 1.2rem; font-weight: 700; margin: 20px 0;">Prelaunch Price — Save 7-10%</p>
+
+                <div class="price-features">
+                    <div class="price-feature">Complete 70-Day NEET Success Plan</div>
+                    <div class="price-feature">Daily Tasks & Revision System</div>
+                    <div class="price-feature">Practice Tests & MCQs</div>
+                    <div class="price-feature">Mindset & Motivation Coaching</div>
+                    <div class="price-feature">Telegram Community Access</div>
+                    <div class="price-feature">PYQs & Formula Sheets</div>
+                    <div class="price-feature">Lifetime Updates & Support</div>
+                </div>
+
+                <p style="margin: 30px 0; font-size: 1.1rem; line-height: 1.8;">This small investment ensures your syllabus is completed in 70 days, your parents' dream is fulfilled, and your effort is guided by experts.</p>
+
+                <a href="#register" class="btn btn-primary" style="width: 100%; margin-top: 20px;">✅ Secure My Investment & Start My 70-Day Journey</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Urgency Section -->
+    <section class="urgency">
+        <div class="container">
+            <h2 class="section-title" style="color: white; margin-bottom: 20px;">⚡ Hurry! Limited Early Warrior Spots Left</h2>
+            <p style="font-size: 1.3rem; margin-bottom: 40px; opacity: 0.95;">Only first 2,000 students get priority access + guaranteed launch discount</p>
+
+            <div class="countdown">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="spots">1,900</span>
+                    <span class="countdown-label">Spots Left</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number">100+</span>
+                    <span class="countdown-label">Registered Today</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number">70</span>
+                    <span class="countdown-label">Days to Success</span>
+                </div>
+            </div>
+
+            <p style="font-size: 1.4rem; margin-top: 40px; font-weight: 600;">🎯 Imagine telling your parents you finished your full syllabus in 70 days</p>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="form-section" id="register">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2 class="form-title">Register Now & Lock Your Discount</h2>
+                    <p class="form-subtitle">Only 2,000 Early Warrior spots available — Don't miss your chance!</p>
+                </div>
+
+                <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeJpGsKxEsivzdrGQicGjHg2LnG0CWVpbrML8RHFi8Anjf7AA/viewform?embedded=true" width="100%" height="800" frameborder="0" marginheight="0" marginwidth="0" style="border-radius: 10px;">Loading…</iframe>
+
+                <p class="security-note">🔒 Your details are safe & secure. We never share your data. Used only for priority access & launch updates.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">Our Team & Community</h2>
+                <p style="font-size: 1.2rem; color: #666; margin-bottom: 30px;">You are not alone in this journey</p>
+
+                <div class="trust-line">
+                    We are a dedicated team working every day to make your NEET journey structured, supported and worry-free.<br><br>
+                    <span style="color: #F4B400; font-size: 1.6rem;">Your effort + our system = Parents' proud smile 🏆</span>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin
